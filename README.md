@@ -9,7 +9,7 @@ Daily OS / System Programming in C — one topic per day, basic → advanced.
 | Day | Topic | File |
 |-----|-------|------|
 | 01 | Process — fork, wait, exec | `Day01_Process/process_basic.c` |
-| 02 | Threads — pthread basics | coming soon |
+| 02 | Threads — pthread basics | `Day02_Threads/thread_basic.c` |
 | 03 | Unnamed Pipes | coming soon |
 | 04 | Named Pipes (FIFO) | coming soon |
 | 05 | Shared Memory | coming soon |
